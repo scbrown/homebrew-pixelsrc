@@ -6,28 +6,28 @@
 class Pxl < Formula
   desc "GenAI-native pixel art format and compiler"
   homepage "https://github.com/scbrown/pixelsrc"
-  version "0.11.1"
+  version "0.11.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/scbrown/pixelsrc/releases/download/v0.11.1/pxl-v0.11.1-aarch64-apple-darwin.tar.gz"
-      sha256 "d0e0a4ef1b6d856bd8902f2e41a824b474de1169d0fa68e5f1d1da9226d21beb"
+      url "https://github.com/scbrown/pixelsrc/releases/download/v0.11.2/pxl-v0.11.2-aarch64-apple-darwin.tar.gz"
+      sha256 "b99439127d61697e07a5f9a4503f3e6b08736dbb90f5c7c515f173ddc2120660"
     end
     on_intel do
-      url "https://github.com/scbrown/pixelsrc/releases/download/v0.11.1/pxl-v0.11.1-x86_64-apple-darwin.tar.gz"
-      sha256 "0edfe15c1c2fec57dadebda60cfe67092d08d8562894a199f8934c8f2238945a"
+      url "https://github.com/scbrown/pixelsrc/releases/download/v0.11.2/pxl-v0.11.2-x86_64-apple-darwin.tar.gz"
+      sha256 "330e9994bb71355d494e4d1b8ec7b762624da1ab1032f301b824756030e6a8ef"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/scbrown/pixelsrc/releases/download/v0.11.1/pxl-v0.11.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "be19f061848ddc70f4672dfa81048136f6e54656d84e4a91c3fd27067cb1e5ea"
+      url "https://github.com/scbrown/pixelsrc/releases/download/v0.11.2/pxl-v0.11.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b08d1f2ab683b3b75c401699c79fec39e07ded74498265420dc347129aa579a7"
     end
     on_intel do
-      url "https://github.com/scbrown/pixelsrc/releases/download/v0.11.1/pxl-v0.11.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d78b0103a8e9c80bdf4999e2d0ccce29c055254816a8eeaabc3600d59eb8a7e7"
+      url "https://github.com/scbrown/pixelsrc/releases/download/v0.11.2/pxl-v0.11.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "73f482e454edbd802d84b99027f65bf825571eae062cca6f534d80622d41b111"
     end
   end
 
